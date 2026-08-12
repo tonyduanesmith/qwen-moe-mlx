@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.experts
+*.experts.partial
+manifest.json
+models/
+*.log
+.DS_Store

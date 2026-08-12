@@ -1,0 +1,5 @@
+# The fast path additionally needs an MLX build exposing _unsafe_writable_ptr
+# and mx.mtlio; stock MLX runs correctly via the pool-free path (--cap 0).
+# See README, "Requirements".
+mlx-lm>=0.31.3
+numpy>=1.26
